@@ -19,5 +19,5 @@ python src/greet.py
 python -m unittest discover -s tests
 ```
 
-This project is intentionally small — it exists so its an easy place to
+This project is intentionally small — it exists so it's an easy place to
 practice opening a pull request.
